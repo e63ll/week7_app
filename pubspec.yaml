@@ -1,0 +1,30 @@
+name: week7_app
+description: Week 7 Flutter app upgraded to Offline-First with dual local storage (Drift & Hive), a sync engine and network monitoring.
+publish_to: 'none'
+version: 1.0.0+1
+
+environment:
+  sdk: '>=3.0.0 <4.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+  dio: ^5.7.0
+  get: ^4.6.6
+  get_storage: ^2.1.1
+  drift: ^2.20.0
+  sqlite3_flutter_libs: ^0.5.0
+  hive: ^2.2.3
+  hive_flutter: ^1.1.0
+  connectivity_plus: ^6.0.0
+  path_provider: ^2.1.0
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^3.0.0
+  drift_dev: ^2.20.0
+  build_runner: ^2.4.0
+
+flutter:
+  uses-material-design: true
